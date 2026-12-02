@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:15:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:15:27 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>MIT 6.036 Lecture 3: Features</title>
+      <description>MIT Intro to Machine Learning: feature representations and transformations.
+
+Source: https://www.youtube.com/watch?v=WZVNvfMdk-E</description>
+      <itunes:summary>MIT Intro to Machine Learning: feature representations and transformations.
+
+Source: https://www.youtube.com/watch?v=WZVNvfMdk-E</itunes:summary>
+      <link>https://www.youtube.com/watch?v=WZVNvfMdk-E</link>
+      <guid isPermaLink="false">6cfed71d-27a9-4782-9d11-bb7d64b51b36</guid>
+      <pubDate>Wed, 02 Dec 2026 11:15:19 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-004-mit-6-036-lecture-3-features/004-mit-6-036-lecture-3-features.mp4" length="156665167" type="video/mp4"/>
+      <itunes:duration>1:21:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>MIT 6.036 Lecture 2: Perceptrons</title>
       <description>MIT Intro to Machine Learning: the perceptron algorithm and linear classifiers.
