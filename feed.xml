@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:15:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:15:48 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>MIT 6.036 Lecture 5: Regression</title>
+      <description>MIT Intro to Machine Learning: linear regression and regularization.
+
+Source: https://www.youtube.com/watch?v=OpvrwhWEUmY</description>
+      <itunes:summary>MIT Intro to Machine Learning: linear regression and regularization.
+
+Source: https://www.youtube.com/watch?v=OpvrwhWEUmY</itunes:summary>
+      <link>https://www.youtube.com/watch?v=OpvrwhWEUmY</link>
+      <guid isPermaLink="false">1864d066-f2e2-48be-8ad3-dd198a2c568c</guid>
+      <pubDate>Wed, 02 Dec 2026 11:15:40 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-006-mit-6-036-lecture-5-regression/006-mit-6-036-lecture-5-regression.mp4" length="176892959" type="video/mp4"/>
+      <itunes:duration>1:22:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>MIT 6.036 Lecture 4: Logistic Regression</title>
       <description>MIT Intro to Machine Learning: logistic regression and loss functions.
