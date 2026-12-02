@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:15:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:16:11 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Formscapes: Teilhard de Chardin, The Omega Point and the Noosphere</title>
+      <description>Cinematic visual essay on Teilhard de Chardin's Omega Point and the noosphere.
+
+Source: https://www.youtube.com/watch?v=Z5HvaRfuQ7I</description>
+      <itunes:summary>Cinematic visual essay on Teilhard de Chardin's Omega Point and the noosphere.
+
+Source: https://www.youtube.com/watch?v=Z5HvaRfuQ7I</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Z5HvaRfuQ7I</link>
+      <guid isPermaLink="false">00beb805-19ff-4bdb-ac5a-7780c1eccdcb</guid>
+      <pubDate>Wed, 02 Dec 2026 11:16:01 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-008-formscapes-teilhard-de-chardin-the-omega-point-and-the-noosp/008-formscapes-teilhard-de-chardin-the-omega-point-and-the-noosp.mp4" length="197331105" type="video/mp4"/>
+      <itunes:duration>0:52:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Asimov: The Last Question (read by Leonard Nimoy)</title>
       <description>Isaac Asimov's short story, read calmly by Leonard Nimoy. Audio only.
