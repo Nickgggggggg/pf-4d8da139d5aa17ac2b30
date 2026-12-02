@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:14:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:14:49 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,20 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Welch Labs: ChatGPT Is Made from 100 Million of These (The Perceptron)</title>
+      <description>Illustrated Guide to AI, ep. 1: the perceptron, the single artificial neuron behind modern AI.
 
+Source: https://www.youtube.com/watch?v=l-9ALe3U-Fg</description>
+      <itunes:summary>Illustrated Guide to AI, ep. 1: the perceptron, the single artificial neuron behind modern AI.
+
+Source: https://www.youtube.com/watch?v=l-9ALe3U-Fg</itunes:summary>
+      <link>https://www.youtube.com/watch?v=l-9ALe3U-Fg</link>
+      <guid isPermaLink="false">4e9ebd62-e85d-4587-96a4-43b07b1712e7</guid>
+      <pubDate>Wed, 02 Dec 2026 11:14:44 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-001-welch-labs-chatgpt-is-made-from-100-million-of-these-the-per/001-welch-labs-chatgpt-is-made-from-100-million-of-these-the-per.mp4" length="74506031" type="video/mp4"/>
+      <itunes:duration>0:24:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
