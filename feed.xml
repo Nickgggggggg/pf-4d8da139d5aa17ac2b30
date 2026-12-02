@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:15:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:15:58 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Asimov: The Last Question (read by Leonard Nimoy)</title>
+      <description>Isaac Asimov's short story, read calmly by Leonard Nimoy. Audio only.
+
+Source: https://www.youtube.com/watch?v=8XOtx4sa9k4</description>
+      <itunes:summary>Isaac Asimov's short story, read calmly by Leonard Nimoy. Audio only.
+
+Source: https://www.youtube.com/watch?v=8XOtx4sa9k4</itunes:summary>
+      <link>https://www.youtube.com/watch?v=8XOtx4sa9k4</link>
+      <guid isPermaLink="false">bb4414bc-abc1-4a3c-9baa-6798d03816af</guid>
+      <pubDate>Wed, 02 Dec 2026 11:15:55 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-007-asimov-the-last-question-read-by-leonard-nimoy/007-asimov-the-last-question-read-by-leonard-nimoy.m4a" length="18167785" type="audio/mp4"/>
+      <itunes:duration>0:36:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>MIT 6.036 Lecture 5: Regression</title>
       <description>MIT Intro to Machine Learning: linear regression and regularization.
