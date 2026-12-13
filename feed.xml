@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:29:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:30:02 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>TED-Ed — Mary's Room: A Philosophical Thought Experiment</title>
+      <description>Consciousness/neuroscience/spiritual picks, 3 of 4 (philosophy of consciousness): Eleanor Nelsen walks through Frank Jackson's Mary's Room thought experiment, qualia, and the debate over whether subjective experience can be fully captured by physical facts. Animated, 4:52.
+
+Source: https://www.youtube.com/watch?v=mGYmiQkah4o</description>
+      <itunes:summary>Consciousness/neuroscience/spiritual picks, 3 of 4 (philosophy of consciousness): Eleanor Nelsen walks through Frank Jackson's Mary's Room thought experiment, qualia, and the debate over whether subjective experience can be fully captured by physical facts. Animated, 4:52.
+
+Source: https://www.youtube.com/watch?v=mGYmiQkah4o</itunes:summary>
+      <link>https://www.youtube.com/watch?v=mGYmiQkah4o</link>
+      <guid isPermaLink="false">e9e96ea4-31e9-426a-b05d-f5b49979a5db</guid>
+      <pubDate>Sun, 13 Dec 2026 21:29:54 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-041-ted-ed-mary-s-room-a-philosophical-thought-experiment/041-ted-ed-mary-s-room-a-philosophical-thought-experiment.mp4" length="8545491" type="video/mp4"/>
+      <itunes:duration>0:04:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Well — The Neuroscience of Spiritual Experiences (Patrick McNamara)</title>
       <description>Consciousness/neuroscience/spiritual picks, 4 of 4 (spiritual side): experimental neuroscientist Patrick McNamara explains, calmly and with brain imagery, how spiritual and religious experience can 'de-center' and update the brain's model of the self. 8:09.
