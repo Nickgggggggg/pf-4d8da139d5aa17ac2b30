@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:51:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:52:03 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Art of the Problem — How Turing Machines Work</title>
+      <description>Art of the Problem (8:46): visual, physical explanation of how the Turing machine was conceived and why it can compute anything computable. Part of the Computer Science series.
+
+Source: https://www.youtube.com/watch?v=-ZS_zFg4w5k</description>
+      <itunes:summary>Art of the Problem (8:46): visual, physical explanation of how the Turing machine was conceived and why it can compute anything computable. Part of the Computer Science series.
+
+Source: https://www.youtube.com/watch?v=-ZS_zFg4w5k</itunes:summary>
+      <link>https://www.youtube.com/watch?v=-ZS_zFg4w5k</link>
+      <guid isPermaLink="false">3715fe0f-e916-42fa-8ec7-9a7e6a96c9a7</guid>
+      <pubDate>Sun, 13 Dec 2026 19:51:53 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-018-art-of-the-problem-how-turing-machines-work/018-art-of-the-problem-how-turing-machines-work.mp4" length="50241504" type="video/mp4"/>
+      <itunes:duration>0:08:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Asianometry — How ASML Won Lithography (&amp; Why Japan Lost)</title>
       <description>Asianometry (15:54): calm history of how the Dutch company ASML overtook Nikon and Canon to become the leading maker of chip lithography machines.
