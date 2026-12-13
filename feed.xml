@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:08:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:08:21 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown — Essence of Linear Algebra, Ch. 12: Cramer's rule, explained geometrically</title>
+      <description>3Blue1Brown, Essence of Linear Algebra, Chapter 12 of 16: Cramer's rule, explained geometrically. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=jBsC34PxzoM</description>
+      <itunes:summary>3Blue1Brown, Essence of Linear Algebra, Chapter 12 of 16: Cramer's rule, explained geometrically. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=jBsC34PxzoM</itunes:summary>
+      <link>https://www.youtube.com/watch?v=jBsC34PxzoM</link>
+      <guid isPermaLink="false">fcfffc07-1373-4fc2-8faa-a638869a887c</guid>
+      <pubDate>Sun, 13 Dec 2026 21:08:10 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-028-3blue1brown-essence-of-linear-algebra-ch-12-cramer-s-rule-ex/028-3blue1brown-essence-of-linear-algebra-ch-12-cramer-s-rule-ex.mp4" length="73763288" type="video/mp4"/>
+      <itunes:duration>0:12:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown — Essence of Linear Algebra, Ch. 13: Change of basis</title>
       <description>3Blue1Brown, Essence of Linear Algebra, Chapter 13 of 16: Change of basis. Watch in order starting from Chapter 1.
