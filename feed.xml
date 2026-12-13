@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:15:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:15:23 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Primer — Simulating Natural Selection</title>
+      <description>Blob creatures with varying size, speed and sense compete for food in a simulation, showing how natural selection shapes a population.
+
+Source: https://www.youtube.com/watch?v=0ZGbIKd0XrM</description>
+      <itunes:summary>Blob creatures with varying size, speed and sense compete for food in a simulation, showing how natural selection shapes a population.
+
+Source: https://www.youtube.com/watch?v=0ZGbIKd0XrM</itunes:summary>
+      <link>https://www.youtube.com/watch?v=0ZGbIKd0XrM</link>
+      <guid isPermaLink="false">240543cf-f711-488a-b076-ee1446e6948a</guid>
+      <pubDate>Sun, 13 Dec 2026 20:15:15 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-020-primer-simulating-natural-selection/020-primer-simulating-natural-selection.mp4" length="19102035" type="video/mp4"/>
+      <itunes:duration>0:10:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/020-primer-simulating-natural-selection.jpg"/>
+    </item>
     <item>
       <title>Spanning Tree — Understanding the Halting Problem</title>
       <description>Animated explainer with little robot characters: why no program can decide whether any given program will run forever or halt.
