@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:15:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:15:46 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Sebastian Lague — Exploring How Computers Work</title>
+      <description>Visual exploration of computer fundamentals: logic gates built from real circuits, binary and two's complement.
+
+Source: https://www.youtube.com/watch?v=QZwneRb-zqA</description>
+      <itunes:summary>Visual exploration of computer fundamentals: logic gates built from real circuits, binary and two's complement.
+
+Source: https://www.youtube.com/watch?v=QZwneRb-zqA</itunes:summary>
+      <link>https://www.youtube.com/watch?v=QZwneRb-zqA</link>
+      <guid isPermaLink="false">94c27e8b-37d8-44a0-b5d0-57e3bc1b9a93</guid>
+      <pubDate>Sun, 13 Dec 2026 20:15:38 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-022-sebastian-lague-exploring-how-computers-work/022-sebastian-lague-exploring-how-computers-work.mp4" length="34093695" type="video/mp4"/>
+      <itunes:duration>0:18:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/022-sebastian-lague-exploring-how-computers-work.jpg"/>
+    </item>
     <item>
       <title>Reducible — Introduction to Graph Theory: A Computer Science Perspective</title>
       <description>Animated introduction to graphs (vertices, edges, paths, connectivity) and why they model networks, maps and many computer science problems.
