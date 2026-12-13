@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:09:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:09:55 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Three Days Grace — 01. It's All Over (One-X)</title>
+      <description>Track 01 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=_g2M9xMH9_I</description>
+      <itunes:summary>Track 01 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=_g2M9xMH9_I</itunes:summary>
+      <link>https://www.youtube.com/watch?v=_g2M9xMH9_I</link>
+      <guid isPermaLink="false">c22d8ff5-4976-416c-8887-2bf2f88d37f0</guid>
+      <pubDate>Sun, 13 Dec 2026 17:08:52 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-022-three-days-grace-01-it-s-all-over-one-x/022-three-days-grace-01-it-s-all-over-one-x.m4a" length="4035443" type="audio/mp4"/>
+      <itunes:duration>0:04:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Three Days Grace — 02. Pain (One-X)</title>
       <description>Track 02 from Three Days Grace's album One-X (2006).
