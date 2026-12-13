@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:37:54 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Essentia Foundation — New Science About the Nature of Consciousness</title>
+      <description>Consciousness-forward follow-up, 3 of 3: Essentia Foundation's short animated film asks whether the brain produces the mind or is instead the image of a state of consciousness, citing cases where reduced brain activity goes with richer experience. 3:24.
+
+Source: https://www.youtube.com/watch?v=Nls4o_mR-sY</description>
+      <itunes:summary>Consciousness-forward follow-up, 3 of 3: Essentia Foundation's short animated film asks whether the brain produces the mind or is instead the image of a state of consciousness, citing cases where reduced brain activity goes with richer experience. 3:24.
+
+Source: https://www.youtube.com/watch?v=Nls4o_mR-sY</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Nls4o_mR-sY</link>
+      <guid isPermaLink="false">18c11ee4-dc05-4c20-825f-bf27f702de51</guid>
+      <pubDate>Sun, 13 Dec 2026 21:37:46 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-045-essentia-foundation-new-science-about-the-nature-of-consciou/045-essentia-foundation-new-science-about-the-nature-of-consciou.mp4" length="36167449" type="video/mp4"/>
+      <itunes:duration>0:03:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>TED-Ed — Why are AI data centers using so much electricity? - Sajan Saini</title>
       <description>Another perspective on AI datacenters after Branch Education’s “How do AI Processors Work?”. A short animated TED-Ed lesson that zooms out from the chips to the whole facility: its zones (power systems, network operations, meet-me room, server rooms), why GPUs and their wiring generate so much heat, cooling methods (cooling towers, chilled water behind boards, immersion), and optical interconnects as a way to cut power use.
