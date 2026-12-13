@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:35:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:28:50 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Papa Roach — Getting Away With Murder</title>
+      <description>Original studio version of Getting Away With Murder by Papa Roach (album Getting Away With Murder, 2004). Plays in Devil May Cry Season 2 Episode 1 (as a Power Glove remix in the show).
+
+Source: https://www.youtube.com/watch?v=Q4APBJ1w_tQ</description>
+      <itunes:summary>Original studio version of Getting Away With Murder by Papa Roach (album Getting Away With Murder, 2004). Plays in Devil May Cry Season 2 Episode 1 (as a Power Glove remix in the show).
+
+Source: https://www.youtube.com/watch?v=Q4APBJ1w_tQ</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Q4APBJ1w_tQ</link>
+      <guid isPermaLink="false">a6b33c30-df58-4e1d-8976-60357244217f</guid>
+      <pubDate>Sun, 13 Dec 2026 18:28:43 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-024-papa-roach-getting-away-with-murder/024-papa-roach-getting-away-with-murder.m4a" length="3096832" type="audio/mp4"/>
+      <itunes:duration>0:03:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Papa Roach — Last Resort</title>
       <description>Official studio audio of Last Resort by Papa Roach (Infest, 2000).
