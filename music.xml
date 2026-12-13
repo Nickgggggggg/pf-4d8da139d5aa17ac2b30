@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 16:47:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:47:25 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>SEREBRO — Otpusti Menya (Original)</title>
+      <description>Original studio version of Otpusti Menya (Отпусти меня) / Let Me Go, official audio.
+
+Source: https://www.youtube.com/watch?v=6jUDAdBdaIs</description>
+      <itunes:summary>Original studio version of Otpusti Menya (Отпусти меня) / Let Me Go, official audio.
+
+Source: https://www.youtube.com/watch?v=6jUDAdBdaIs</itunes:summary>
+      <link>https://www.youtube.com/watch?v=6jUDAdBdaIs</link>
+      <guid isPermaLink="false">c6c834b4-334b-4da8-aa86-3fbafc78baed</guid>
+      <pubDate>Sun, 13 Dec 2026 16:47:18 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-004-serebro-otpusti-menya-original/004-serebro-otpusti-menya-original.m4a" length="3772677" type="audio/mp4"/>
+      <itunes:duration>0:03:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>SEREBRO — Malo Tebya (Hardstyle)</title>
       <description>Viral Hardstyle remix of Malo Tebya (Zyzz Music).
