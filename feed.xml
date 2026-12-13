@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:09:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:09:27 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown — Essence of Linear Algebra, Ch. 6: The determinant</title>
+      <description>3Blue1Brown, Essence of Linear Algebra, Chapter 6 of 16: The determinant. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=Ip3X9LOh2dk</description>
+      <itunes:summary>3Blue1Brown, Essence of Linear Algebra, Chapter 6 of 16: The determinant. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=Ip3X9LOh2dk</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Ip3X9LOh2dk</link>
+      <guid isPermaLink="false">63c78f9e-5d54-434b-9ea6-a2b605a5f4c3</guid>
+      <pubDate>Sun, 13 Dec 2026 21:09:18 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-034-3blue1brown-essence-of-linear-algebra-ch-6-the-determinant/034-3blue1brown-essence-of-linear-algebra-ch-6-the-determinant.mp4" length="36926889" type="video/mp4"/>
+      <itunes:duration>0:10:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown — Essence of Linear Algebra, Ch. 7: Inverse matrices, column space and null space</title>
       <description>3Blue1Brown, Essence of Linear Algebra, Chapter 7 of 16: Inverse matrices, column space and null space. Watch in order starting from Chapter 1.
