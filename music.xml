@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:08:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:08:54 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Three Days Grace — 07. Get Out Alive (One-X)</title>
+      <description>Track 07 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=Ssh6SwGpSDQ</description>
+      <itunes:summary>Track 07 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=Ssh6SwGpSDQ</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Ssh6SwGpSDQ</link>
+      <guid isPermaLink="false">e0ea1773-0bde-4f60-8406-1ffc185fcca6</guid>
+      <pubDate>Sun, 13 Dec 2026 17:08:22 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-016-three-days-grace-07-get-out-alive-one-x/016-three-days-grace-07-get-out-alive-one-x.m4a" length="4233308" type="audio/mp4"/>
+      <itunes:duration>0:04:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Three Days Grace — 08. Let It Die (One-X)</title>
       <description>Track 08 from Three Days Grace's album One-X (2006).
