@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:09:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:09:24 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Three Days Grace — 04. Never Too Late (One-X)</title>
+      <description>Track 04 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=shnP-Qye-hQ</description>
+      <itunes:summary>Track 04 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=shnP-Qye-hQ</itunes:summary>
+      <link>https://www.youtube.com/watch?v=shnP-Qye-hQ</link>
+      <guid isPermaLink="false">5d10800e-6d27-44e9-86eb-f55904a1c7b2</guid>
+      <pubDate>Sun, 13 Dec 2026 17:08:37 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-019-three-days-grace-04-never-too-late-one-x/019-three-days-grace-04-never-too-late-one-x.m4a" length="3386134" type="audio/mp4"/>
+      <itunes:duration>0:03:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Three Days Grace — 05. On My Own (One-X)</title>
       <description>Track 05 from Three Days Grace's album One-X (2006).
