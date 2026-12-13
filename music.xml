@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 16:47:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:47:14 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>SEREBRO — Malo Tebya (Hardstyle)</title>
+      <description>Viral Hardstyle remix of Malo Tebya (Zyzz Music).
+
+Source: https://www.youtube.com/watch?v=r45SFAj_m00</description>
+      <itunes:summary>Viral Hardstyle remix of Malo Tebya (Zyzz Music).
+
+Source: https://www.youtube.com/watch?v=r45SFAj_m00</itunes:summary>
+      <link>https://www.youtube.com/watch?v=r45SFAj_m00</link>
+      <guid isPermaLink="false">60b389e2-bd03-45b1-8503-7b05d6c3d3b6</guid>
+      <pubDate>Sun, 13 Dec 2026 16:47:07 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-003-serebro-malo-tebya-hardstyle/003-serebro-malo-tebya-hardstyle.m4a" length="2663012" type="audio/mp4"/>
+      <itunes:duration>0:02:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>SEREBRO — Malo Tebya (Slowed)</title>
       <description>Slowed + reverb version of Malo Tebya (Мало тебя).
