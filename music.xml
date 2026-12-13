@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:47:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:11:11 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>6arelyhuman — Faster n Harder</title>
+      <description>Official audio of Faster n Harder by 6arelyhuman (original version).
+
+Source: https://www.youtube.com/watch?v=BTksETlbL8E</description>
+      <itunes:summary>Official audio of Faster n Harder by 6arelyhuman (original version).
+
+Source: https://www.youtube.com/watch?v=BTksETlbL8E</itunes:summary>
+      <link>https://www.youtube.com/watch?v=BTksETlbL8E</link>
+      <guid isPermaLink="false">2be3c71c-585b-4b03-af44-48eac0ec5533</guid>
+      <pubDate>Sun, 13 Dec 2026 19:11:04 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-026-6arelyhuman-faster-n-harder/026-6arelyhuman-faster-n-harder.m4a" length="1997882" type="audio/mp4"/>
+      <itunes:duration>0:02:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ayesha Erotica — Hands Up! (TikTok Remix, Slowed)</title>
       <description>Slowed and reverb version of the viral TikTok remix of Hands Up! (6arelyhuman) with Ayesha Erotica, made by actorol (remix - extended - slowed &amp; reverb).
