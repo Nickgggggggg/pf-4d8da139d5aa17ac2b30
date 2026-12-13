@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:09:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:35:17 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Papa Roach — Last Resort</title>
+      <description>Official studio audio of Last Resort by Papa Roach (Infest, 2000).
+
+Source: https://www.youtube.com/watch?v=PiihIwhjIvQ</description>
+      <itunes:summary>Official studio audio of Last Resort by Papa Roach (Infest, 2000).
+
+Source: https://www.youtube.com/watch?v=PiihIwhjIvQ</itunes:summary>
+      <link>https://www.youtube.com/watch?v=PiihIwhjIvQ</link>
+      <guid isPermaLink="false">6b8a9b50-aeaa-4dda-b992-d04d1583ddce</guid>
+      <pubDate>Sun, 13 Dec 2026 17:35:10 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-023-papa-roach-last-resort/023-papa-roach-last-resort.m4a" length="3232552" type="audio/mp4"/>
+      <itunes:duration>0:03:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Three Days Grace — 01. It's All Over (One-X)</title>
       <description>Track 01 from Three Days Grace's album One-X (2006).
