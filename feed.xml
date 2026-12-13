@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:16:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:38:23 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Branch Education: How do AI Processors Work?</title>
+      <description>3D animated breakdown starting from a single logic gate and building up to how transistors, adders, multipliers, and tensor cores power modern AI processors.
+
+Source: https://www.youtube.com/watch?v=vDwLVl_A_Sk</description>
+      <itunes:summary>3D animated breakdown starting from a single logic gate and building up to how transistors, adders, multipliers, and tensor cores power modern AI processors.
+
+Source: https://www.youtube.com/watch?v=vDwLVl_A_Sk</itunes:summary>
+      <link>https://www.youtube.com/watch?v=vDwLVl_A_Sk</link>
+      <guid isPermaLink="false">b23f7035-43c6-44c1-b7e6-dfe35406729f</guid>
+      <pubDate>Sun, 13 Dec 2026 14:38:09 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-009-branch-education-how-do-ai-processors-work/009-branch-education-how-do-ai-processors-work.mp4" length="157624187" type="video/mp4"/>
+      <itunes:duration>0:29:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Formscapes: Teilhard de Chardin, The Omega Point and the Noosphere</title>
       <description>Cinematic visual essay on Teilhard de Chardin's Omega Point and the noosphere.
