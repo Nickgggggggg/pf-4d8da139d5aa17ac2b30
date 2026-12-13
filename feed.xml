@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:08:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:08:42 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown — Essence of Linear Algebra, Ch. 10: Cross products</title>
+      <description>3Blue1Brown, Essence of Linear Algebra, Chapter 10 of 16: Cross products. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=eu6i7WJeinw</description>
+      <itunes:summary>3Blue1Brown, Essence of Linear Algebra, Chapter 10 of 16: Cross products. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=eu6i7WJeinw</itunes:summary>
+      <link>https://www.youtube.com/watch?v=eu6i7WJeinw</link>
+      <guid isPermaLink="false">86ec3f45-32ab-46ea-bf12-3678276c45c5</guid>
+      <pubDate>Sun, 13 Dec 2026 21:08:33 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-030-3blue1brown-essence-of-linear-algebra-ch-10-cross-products/030-3blue1brown-essence-of-linear-algebra-ch-10-cross-products.mp4" length="16088254" type="video/mp4"/>
+      <itunes:duration>0:08:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown — Essence of Linear Algebra, Ch. 11: Cross products in the light of linear transformations</title>
       <description>3Blue1Brown, Essence of Linear Algebra, Chapter 11 of 16: Cross products in the light of linear transformations. Watch in order starting from Chapter 1.
