@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 16:47:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:47:37 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>SEREBRO — Otpusti Menya (Slowed)</title>
+      <description>Slowed version of Otpusti Menya (Отпусти меня).
+
+Source: https://www.youtube.com/watch?v=q4bmVLq1sDk</description>
+      <itunes:summary>Slowed version of Otpusti Menya (Отпусти меня).
+
+Source: https://www.youtube.com/watch?v=q4bmVLq1sDk</itunes:summary>
+      <link>https://www.youtube.com/watch?v=q4bmVLq1sDk</link>
+      <guid isPermaLink="false">c09c6cb3-5e07-4ddb-bd9a-fe5b971d7e8c</guid>
+      <pubDate>Sun, 13 Dec 2026 16:47:29 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-005-serebro-otpusti-menya-slowed/005-serebro-otpusti-menya-slowed.m4a" length="4813243" type="audio/mp4"/>
+      <itunes:duration>0:04:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>SEREBRO — Otpusti Menya (Original)</title>
       <description>Original studio version of Otpusti Menya (Отпусти меня) / Let Me Go, official audio.
