@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:37:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:38:05 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Essentia Foundation — What Does Quantum Entanglement Reveal About Reality?</title>
+      <description>Consciousness-forward follow-up, 2 of 3: Essentia Foundation's short animated film uses entanglement to argue that the physical world has no standalone existence and is the appearance of a deeper reality. 2:57.
+
+Source: https://www.youtube.com/watch?v=59dWdQuSMnk</description>
+      <itunes:summary>Consciousness-forward follow-up, 2 of 3: Essentia Foundation's short animated film uses entanglement to argue that the physical world has no standalone existence and is the appearance of a deeper reality. 2:57.
+
+Source: https://www.youtube.com/watch?v=59dWdQuSMnk</itunes:summary>
+      <link>https://www.youtube.com/watch?v=59dWdQuSMnk</link>
+      <guid isPermaLink="false">bf26553a-46d9-4133-b2af-772cc503efdb</guid>
+      <pubDate>Sun, 13 Dec 2026 21:37:57 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-046-essentia-foundation-what-does-quantum-entanglement-reveal-ab/046-essentia-foundation-what-does-quantum-entanglement-reveal-ab.mp4" length="25738548" type="video/mp4"/>
+      <itunes:duration>0:02:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Essentia Foundation — New Science About the Nature of Consciousness</title>
       <description>Consciousness-forward follow-up, 3 of 3: Essentia Foundation's short animated film asks whether the brain produces the mind or is instead the image of a state of consciousness, citing cases where reduced brain activity goes with richer experience. 3:24.
