@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:30:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:30:13 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>TED-Ed — What Is Consciousness? (Michael S. A. Graziano)</title>
+      <description>Consciousness/neuroscience/spiritual picks, 2 of 4 (consciousness): neuroscientist Michael Graziano uses a stroke patient's hemispatial neglect to separate the brain's information processing from conscious awareness, and surveys theories of where consciousness comes from. Animated, 5:12.
+
+Source: https://www.youtube.com/watch?v=MASBIB7zPo4</description>
+      <itunes:summary>Consciousness/neuroscience/spiritual picks, 2 of 4 (consciousness): neuroscientist Michael Graziano uses a stroke patient's hemispatial neglect to separate the brain's information processing from conscious awareness, and surveys theories of where consciousness comes from. Animated, 5:12.
+
+Source: https://www.youtube.com/watch?v=MASBIB7zPo4</itunes:summary>
+      <link>https://www.youtube.com/watch?v=MASBIB7zPo4</link>
+      <guid isPermaLink="false">528a24ee-3d0d-4848-b36a-fdd324170861</guid>
+      <pubDate>Sun, 13 Dec 2026 21:30:04 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-042-ted-ed-what-is-consciousness-michael-s-a-graziano/042-ted-ed-what-is-consciousness-michael-s-a-graziano.mp4" length="9054952" type="video/mp4"/>
+      <itunes:duration>0:05:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>TED-Ed — Mary's Room: A Philosophical Thought Experiment</title>
       <description>Consciousness/neuroscience/spiritual picks, 3 of 4 (philosophy of consciousness): Eleanor Nelsen walks through Frank Jackson's Mary's Room thought experiment, qualia, and the debate over whether subjective experience can be fully captured by physical facts. Animated, 4:52.
