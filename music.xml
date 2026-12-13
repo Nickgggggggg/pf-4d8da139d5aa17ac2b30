@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:09:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:09:15 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Three Days Grace — 05. On My Own (One-X)</title>
+      <description>Track 05 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=1pVUhstEUN8</description>
+      <itunes:summary>Track 05 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=1pVUhstEUN8</itunes:summary>
+      <link>https://www.youtube.com/watch?v=1pVUhstEUN8</link>
+      <guid isPermaLink="false">8b658ddc-5eeb-422c-8e84-101848eb259b</guid>
+      <pubDate>Sun, 13 Dec 2026 17:08:32 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-018-three-days-grace-05-on-my-own-one-x/018-three-days-grace-05-on-my-own-one-x.m4a" length="3006883" type="audio/mp4"/>
+      <itunes:duration>0:03:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Three Days Grace — 06. Riot (One-X)</title>
       <description>Track 06 from Three Days Grace's album One-X (2006).
