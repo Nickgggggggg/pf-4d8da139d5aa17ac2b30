@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:30:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:30:48 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>TED-Ed — Why are AI data centers using so much electricity? - Sajan Saini</title>
+      <description>Another perspective on AI datacenters after Branch Education’s “How do AI Processors Work?”. A short animated TED-Ed lesson that zooms out from the chips to the whole facility: its zones (power systems, network operations, meet-me room, server rooms), why GPUs and their wiring generate so much heat, cooling methods (cooling towers, chilled water behind boards, immersion), and optical interconnects as a way to cut power use.
+
+Source: https://www.youtube.com/watch?v=z3Y-gsBKChc</description>
+      <itunes:summary>Another perspective on AI datacenters after Branch Education’s “How do AI Processors Work?”. A short animated TED-Ed lesson that zooms out from the chips to the whole facility: its zones (power systems, network operations, meet-me room, server rooms), why GPUs and their wiring generate so much heat, cooling methods (cooling towers, chilled water behind boards, immersion), and optical interconnects as a way to cut power use.
+
+Source: https://www.youtube.com/watch?v=z3Y-gsBKChc</itunes:summary>
+      <link>https://www.youtube.com/watch?v=z3Y-gsBKChc</link>
+      <guid isPermaLink="false">87452f34-298a-4661-8251-6d4d0411ab49</guid>
+      <pubDate>Sun, 13 Dec 2026 21:30:39 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-044-ted-ed-why-are-ai-data-centers-using-so-much-electricity-saj/044-ted-ed-why-are-ai-data-centers-using-so-much-electricity-saj.mp4" length="43696731" type="video/mp4"/>
+      <itunes:duration>0:06:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Kurzgesagt — The Origin of Consciousness: How Unaware Things Became Aware</title>
       <description>Consciousness/neuroscience/spiritual picks, 1 of 4 (neuroscience basics): Kurzgesagt traces how awareness may have evolved step by step, from simple organisms reacting to food up toward the consciousness humans have today. Animated, 9:41.
