@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:09:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:10:00 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown — Essence of Linear Algebra, Ch. 3: Linear transformations and matrices</title>
+      <description>3Blue1Brown, Essence of Linear Algebra, Chapter 3 of 16: Linear transformations and matrices. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=kYB8IZa5AuE</description>
+      <itunes:summary>3Blue1Brown, Essence of Linear Algebra, Chapter 3 of 16: Linear transformations and matrices. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=kYB8IZa5AuE</itunes:summary>
+      <link>https://www.youtube.com/watch?v=kYB8IZa5AuE</link>
+      <guid isPermaLink="false">fa2f674e-a8bb-43ff-85ec-d4580ce868e0</guid>
+      <pubDate>Sun, 13 Dec 2026 21:09:51 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-037-3blue1brown-essence-of-linear-algebra-ch-3-linear-transforma/037-3blue1brown-essence-of-linear-algebra-ch-3-linear-transforma.mp4" length="33236194" type="video/mp4"/>
+      <itunes:duration>0:10:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown — Essence of Linear Algebra, Ch. 4: Matrix multiplication as composition</title>
       <description>3Blue1Brown, Essence of Linear Algebra, Chapter 4 of 16: Matrix multiplication as composition. Watch in order starting from Chapter 1.
