@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:09:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:09:44 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Three Days Grace — 02. Pain (One-X)</title>
+      <description>Track 02 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=6PeQkhS6mpE</description>
+      <itunes:summary>Track 02 from Three Days Grace's album One-X (2006).
+
+Source: https://www.youtube.com/watch?v=6PeQkhS6mpE</itunes:summary>
+      <link>https://www.youtube.com/watch?v=6PeQkhS6mpE</link>
+      <guid isPermaLink="false">3c6b15ee-c559-467b-8f57-173636aa7627</guid>
+      <pubDate>Sun, 13 Dec 2026 17:08:47 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-021-three-days-grace-02-pain-one-x/021-three-days-grace-02-pain-one-x.m4a" length="3284446" type="audio/mp4"/>
+      <itunes:duration>0:03:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Three Days Grace — 03. Animal I Have Become (One-X)</title>
       <description>Track 03 from Three Days Grace's album One-X (2006).
