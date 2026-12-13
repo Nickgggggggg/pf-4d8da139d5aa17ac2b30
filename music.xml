@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nick's Music</title>
+    <link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link>
+    <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
+    <description>Private music feed, curated for Nick.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 13 Dec 2026 16:46:52 +0000</lastBuildDate>
+    <itunes:author>Nick</itunes:author>
+    <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>yes</itunes:block>
+    <itunes:category text="Music"/>
+    <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
+    <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>SEREBRO — Malo Tebya (Original)</title>
+      <description>Original studio version of Malo Tebya (Мало тебя) by SEREBRO.
+
+Source: https://www.youtube.com/watch?v=nnoyFnaa_BI</description>
+      <itunes:summary>Original studio version of Malo Tebya (Мало тебя) by SEREBRO.
+
+Source: https://www.youtube.com/watch?v=nnoyFnaa_BI</itunes:summary>
+      <link>https://www.youtube.com/watch?v=nnoyFnaa_BI</link>
+      <guid isPermaLink="false">698f8497-2c8b-4845-a00d-224002b5d520</guid>
+      <pubDate>Sun, 13 Dec 2026 16:46:45 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-001-serebro-malo-tebya-original/001-serebro-malo-tebya-original.m4a" length="3702421" type="audio/mp4"/>
+      <itunes:duration>0:03:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
