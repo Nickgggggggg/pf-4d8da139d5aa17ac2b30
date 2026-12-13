@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:15:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:15:59 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown — But what is a neural network? | Deep learning chapter 1</title>
+      <description>Deep Learning chapter 1: animated explanation of what neurons and layers are and the math behind a neural network recognizing handwritten digits.
+
+Source: https://www.youtube.com/watch?v=aircAruvnKk</description>
+      <itunes:summary>Deep Learning chapter 1: animated explanation of what neurons and layers are and the math behind a neural network recognizing handwritten digits.
+
+Source: https://www.youtube.com/watch?v=aircAruvnKk</itunes:summary>
+      <link>https://www.youtube.com/watch?v=aircAruvnKk</link>
+      <guid isPermaLink="false">a4e8554f-a4f0-4f38-9051-83511d3162a6</guid>
+      <pubDate>Sun, 13 Dec 2026 20:15:49 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-023-3blue1brown-but-what-is-a-neural-network-deep-learning-chapt/023-3blue1brown-but-what-is-a-neural-network-deep-learning-chapt.mp4" length="42608973" type="video/mp4"/>
+      <itunes:duration>0:18:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/023-3blue1brown-but-what-is-a-neural-network-deep-learning-chapt.jpg"/>
+    </item>
     <item>
       <title>Sebastian Lague — Exploring How Computers Work</title>
       <description>Visual exploration of computer fundamentals: logic gates built from real circuits, binary and two's complement.
