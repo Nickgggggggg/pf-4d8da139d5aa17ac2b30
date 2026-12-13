@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:10:10 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown — Essence of Linear Algebra, Ch. 2: Linear combinations, span, and basis vectors</title>
+      <description>3Blue1Brown, Essence of Linear Algebra, Chapter 2 of 16: Linear combinations, span, and basis vectors. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=k7RM-ot2NWY</description>
+      <itunes:summary>3Blue1Brown, Essence of Linear Algebra, Chapter 2 of 16: Linear combinations, span, and basis vectors. Watch in order starting from Chapter 1.
+
+Source: https://www.youtube.com/watch?v=k7RM-ot2NWY</itunes:summary>
+      <link>https://www.youtube.com/watch?v=k7RM-ot2NWY</link>
+      <guid isPermaLink="false">583a196d-f55b-4af1-b591-77a6da5f21d7</guid>
+      <pubDate>Sun, 13 Dec 2026 21:10:02 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-038-3blue1brown-essence-of-linear-algebra-ch-2-linear-combinatio/038-3blue1brown-essence-of-linear-algebra-ch-2-linear-combinatio.mp4" length="18239573" type="video/mp4"/>
+      <itunes:duration>0:09:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown — Essence of Linear Algebra, Ch. 3: Linear transformations and matrices</title>
       <description>3Blue1Brown, Essence of Linear Algebra, Chapter 3 of 16: Linear transformations and matrices. Watch in order starting from Chapter 1.
