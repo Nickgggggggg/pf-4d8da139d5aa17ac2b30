@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:50:18 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown NN Ch. 10 — But how do AI images and videos actually work? | Guest video by Welch Labs</title>
+      <description>3Blue1Brown, Neural networks playlist, item 10 of 10: But how do AI images and videos actually work? | Guest video by Welch Labs. Continues from Chapter 1, 'But what is a neural network?'.
+
+Source: https://www.youtube.com/watch?v=iv-5mZ_9CPY</description>
+      <itunes:summary>3Blue1Brown, Neural networks playlist, item 10 of 10: But how do AI images and videos actually work? | Guest video by Welch Labs. Continues from Chapter 1, 'But what is a neural network?'.
+
+Source: https://www.youtube.com/watch?v=iv-5mZ_9CPY</itunes:summary>
+      <link>https://www.youtube.com/watch?v=iv-5mZ_9CPY</link>
+      <guid isPermaLink="false">32ebd3c6-00dc-404d-a231-ab6d3aac0ce3</guid>
+      <pubDate>Mon, 14 Dec 2026 17:49:57 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-049-3blue1brown-nn-ch-10-but-how-do-ai-images-and-videos-actuall/049-3blue1brown-nn-ch-10-but-how-do-ai-images-and-videos-actuall.mp4" length="240163130" type="video/mp4"/>
+      <itunes:duration>0:37:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Cleo Abram — Neuralink’s Newest Brain Chip Isn’t What You Think</title>
       <description>Headline pick for the human-AI merging path (big view). Cleo Abram visits Neuralink and Precision Neuroscience, explains how brain chips actually read the brain, and argues that this story is not about making us more like machines but about one of the most cutting-edge ways to keep us human. Hosted video with visuals, not animation; chosen on content. Chapters include how the brain works, whether implants can read thoughts, the Utah Array, Neuralink's implant and robot, current uses, and 'how are brain implants huge if true?'. https://www.youtube.com/watch?v=Vna0hkq7U1g
