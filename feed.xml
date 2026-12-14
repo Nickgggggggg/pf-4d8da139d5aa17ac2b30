@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:58:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:59:15 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>WIRED — Neurosurgeon Answers Brain Implant Questions | Tech Support | WIRED</title>
+      <description>Human-narrated replacement for Tomorrow Explained (robotic voice). Problems overview of brain-computer interfaces: how BCIs work, who they help, latency, electrode counts and bandwidth, non-invasive vs implanted, hacking and privacy of neural data, implants becoming obsolete, merging a human brain with AI, reading vs writing to the brain, and the surgery. Answered by Dr. Ben Rapoport, neurosurgeon and co-founder of Precision Neuroscience. Interview format, not animated. https://www.youtube.com/watch?v=piFhYn6KziM
+
+Source: https://www.youtube.com/watch?v=piFhYn6KziM</description>
+      <itunes:summary>Human-narrated replacement for Tomorrow Explained (robotic voice). Problems overview of brain-computer interfaces: how BCIs work, who they help, latency, electrode counts and bandwidth, non-invasive vs implanted, hacking and privacy of neural data, implants becoming obsolete, merging a human brain with AI, reading vs writing to the brain, and the surgery. Answered by Dr. Ben Rapoport, neurosurgeon and co-founder of Precision Neuroscience. Interview format, not animated. https://www.youtube.com/watch?v=piFhYn6KziM
+
+Source: https://www.youtube.com/watch?v=piFhYn6KziM</itunes:summary>
+      <link>https://www.youtube.com/watch?v=piFhYn6KziM</link>
+      <guid isPermaLink="false">cf208888-e5a9-4511-b58b-56ee6f860452</guid>
+      <pubDate>Mon, 14 Dec 2026 18:59:06 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-067-wired-neurosurgeon-answers-brain-implant-questions-tech-supp/067-wired-neurosurgeon-answers-brain-implant-questions-tech-supp.mp4" length="37784450" type="video/mp4"/>
+      <itunes:duration>0:16:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/067-wired-neurosurgeon-answers-brain-implant-questions-tech-supp.jpg"/>
+    </item>
     <item>
       <title>Real Engineering — Why Elon Musk Created Neuralink (feat. Real Science)</title>
       <description>Human-narrated replacement for Silicon Anatomy (robotic voice). How brain chips record neurons: cochlear implants as the first neural interface, the Utah array, Neuralink's thin flexible threads, scar tissue and the brain's immune response, faint microvolt signals, amplification and noise filtering, and getting data out wirelessly. Animated. From 2020, so some details are dated. Narrated by Brian McManus (credited). https://www.youtube.com/watch?v=Hw67Hus6gIY
