@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:54:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:06:47 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Silicon Anatomy — A Brain Chip Hears Only a Handful of Neurons</title>
+      <description>Merging path, step 3 of 3 (start of the descent: electrodes and signals). Visual explainer. Follows the signal from the Utah array to Neuralink's threads: microvolt spikes, noise, filtering, scar tissue, and why each electrode hears only a handful of neurons, ending with spikes decoded into speech. https://www.youtube.com/watch?v=ahATFOyygJE
+
+Source: https://www.youtube.com/watch?v=ahATFOyygJE</description>
+      <itunes:summary>Merging path, step 3 of 3 (start of the descent: electrodes and signals). Visual explainer. Follows the signal from the Utah array to Neuralink's threads: microvolt spikes, noise, filtering, scar tissue, and why each electrode hears only a handful of neurons, ending with spikes decoded into speech. https://www.youtube.com/watch?v=ahATFOyygJE
+
+Source: https://www.youtube.com/watch?v=ahATFOyygJE</itunes:summary>
+      <link>https://www.youtube.com/watch?v=ahATFOyygJE</link>
+      <guid isPermaLink="false">da4e518d-ea17-4228-a9ce-73b5fd3a6b0c</guid>
+      <pubDate>Mon, 14 Dec 2026 18:06:35 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-062-silicon-anatomy-a-brain-chip-hears-only-a-handful-of-neurons/062-silicon-anatomy-a-brain-chip-hears-only-a-handful-of-neurons.mp4" length="88145037" type="video/mp4"/>
+      <itunes:duration>0:09:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/062-silicon-anatomy-a-brain-chip-hears-only-a-handful-of-neurons.jpg"/>
+    </item>
     <item>
       <title>Art of the Problem — How LLMs Took Over The World</title>
       <description>Frontier pick 1 of 4 (big view first). Art of the Problem, animated. A capstone of their AI series: from early neural networks and ImageNet to reinforcement learning in games and the GPT revolution, showing the big picture of how machines learned to predict and generate. Watch this one first.
