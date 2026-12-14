@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:52:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:53:27 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Welch Labs — The Dark Matter of AI [Mechanistic Interpretability]</title>
+      <description>Frontier pick 4 of 4 (deepest look inside). Welch Labs, animated. How Anthropic-style mechanistic interpretability tries to see what is inside a language model: neurons, polysemanticity, and sparse autoencoders on Gemma. Best after the 3Blue1Brown neural network and transformer chapters.
+
+Source: https://www.youtube.com/watch?v=UGO_Ehywuxc</description>
+      <itunes:summary>Frontier pick 4 of 4 (deepest look inside). Welch Labs, animated. How Anthropic-style mechanistic interpretability tries to see what is inside a language model: neurons, polysemanticity, and sparse autoencoders on Gemma. Best after the 3Blue1Brown neural network and transformer chapters.
+
+Source: https://www.youtube.com/watch?v=UGO_Ehywuxc</itunes:summary>
+      <link>https://www.youtube.com/watch?v=UGO_Ehywuxc</link>
+      <guid isPermaLink="false">8da1477d-b6a3-4026-9f2b-c0b33ced2072</guid>
+      <pubDate>Mon, 14 Dec 2026 17:53:17 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-058-welch-labs-the-dark-matter-of-ai-mechanistic-interpretabilit/058-welch-labs-the-dark-matter-of-ai-mechanistic-interpretabilit.mp4" length="58906192" type="video/mp4"/>
+      <itunes:duration>0:24:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown NN Ch. 2 — Gradient descent, how neural networks learn | Deep Learning Chapter 2</title>
       <description>3Blue1Brown, Neural networks playlist, item 2 of 10: Gradient descent, how neural networks learn | Deep Learning Chapter 2. Continues from Chapter 1, 'But what is a neural network?'.
