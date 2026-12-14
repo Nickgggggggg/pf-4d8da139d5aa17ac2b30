@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:53:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:54:05 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Welch Labs — AI can't cross this line and we don't know why. [Scaling Laws]</title>
+      <description>Frontier pick 2 of 4 (one level down: scaling). Welch Labs, animated. What scaling laws are, why loss falls predictably as models, data and compute grow (GPT-3, Chinchilla, GPT-4), and why nobody fully knows why the curve looks like that.
+
+Source: https://www.youtube.com/watch?v=5eqRuVp65eY</description>
+      <itunes:summary>Frontier pick 2 of 4 (one level down: scaling). Welch Labs, animated. What scaling laws are, why loss falls predictably as models, data and compute grow (GPT-3, Chinchilla, GPT-4), and why nobody fully knows why the curve looks like that.
+
+Source: https://www.youtube.com/watch?v=5eqRuVp65eY</itunes:summary>
+      <link>https://www.youtube.com/watch?v=5eqRuVp65eY</link>
+      <guid isPermaLink="false">a04d5100-c6ce-4067-ac05-7d43a651b696</guid>
+      <pubDate>Mon, 14 Dec 2026 17:53:54 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-060-welch-labs-ai-can-t-cross-this-line-and-we-don-t-know-why-sc/060-welch-labs-ai-can-t-cross-this-line-and-we-don-t-know-why-sc.mp4" length="59859615" type="video/mp4"/>
+      <itunes:duration>0:24:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Welch Labs — Can humans make AI any better? [The Bitter Lesson, RLHF and RLVR]</title>
       <description>Frontier pick 3 of 4 (climbing back up: post-training). Welch Labs, mostly animated. The Bitter Lesson, supervised learning vs reinforcement learning, how AlphaGo surpassed humans, and how RLHF and RLVR turn a pretrained model into an assistant or reasoning model. Note: includes some interview clips of Richard Sutton and Dwarkesh Patel.
