@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:56:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:56:46 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>melodysheep — THE HUMAN FUTURE: A Case for Optimism</title>
+      <description>Futuristic, far-out pick on the future of humanity. Cinematic melodysheep (John D. Boswell) documentary, narrated by Will Crowley. Three paths: collapse, plateau, transcendence; existential risks including AI; and a far future where humanity may splinter, with some choosing to merge with machines into a hybrid species and others remaining fully biological. Note: merging is one short passage near the end, and the opening covers collapse and extinction risks. https://www.youtube.com/watch?v=o48X3_XQ9to
+
+Source: https://www.youtube.com/watch?v=o48X3_XQ9to</description>
+      <itunes:summary>Futuristic, far-out pick on the future of humanity. Cinematic melodysheep (John D. Boswell) documentary, narrated by Will Crowley. Three paths: collapse, plateau, transcendence; existential risks including AI; and a far future where humanity may splinter, with some choosing to merge with machines into a hybrid species and others remaining fully biological. Note: merging is one short passage near the end, and the opening covers collapse and extinction risks. https://www.youtube.com/watch?v=o48X3_XQ9to
+
+Source: https://www.youtube.com/watch?v=o48X3_XQ9to</itunes:summary>
+      <link>https://www.youtube.com/watch?v=o48X3_XQ9to</link>
+      <guid isPermaLink="false">878d6f51-6162-4a0b-8d00-5d1b7a7ec9c2</guid>
+      <pubDate>Mon, 14 Dec 2026 18:56:30 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-065-melodysheep-the-human-future-a-case-for-optimism/065-melodysheep-the-human-future-a-case-for-optimism.mp4" length="157580046" type="video/mp4"/>
+      <itunes:duration>0:32:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/065-melodysheep-the-human-future-a-case-for-optimism.jpg"/>
+    </item>
     <item>
       <title>Actualized.org — How To Use Technology To Super-Charge Your Personal Growth</title>
       <description>Nick asked for an Actualized.org (Leo Gura) video relevant to this topic. Leo talks about using technology as a tool for personal growth, and where gadgets become counterproductive. Talking-head format, 19:12. Note: this is the closest Actualized.org video found; the channel has no video specifically on merging humans with AI or transhumanism. https://www.youtube.com/watch?v=PKlXy11kipM
