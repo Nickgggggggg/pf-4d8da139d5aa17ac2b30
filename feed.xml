@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:51:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:51:23 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown NN Ch. 6 — Transformers, the tech behind LLMs | Deep Learning Chapter 5</title>
+      <description>3Blue1Brown, Neural networks playlist, item 6 of 10: Transformers, the tech behind LLMs | Deep Learning Chapter 5. Continues from Chapter 1, 'But what is a neural network?'.
+
+Source: https://www.youtube.com/watch?v=wjZofJX0v4M</description>
+      <itunes:summary>3Blue1Brown, Neural networks playlist, item 6 of 10: Transformers, the tech behind LLMs | Deep Learning Chapter 5. Continues from Chapter 1, 'But what is a neural network?'.
+
+Source: https://www.youtube.com/watch?v=wjZofJX0v4M</itunes:summary>
+      <link>https://www.youtube.com/watch?v=wjZofJX0v4M</link>
+      <guid isPermaLink="false">566ea513-4b77-48d5-a73a-520c54c26648</guid>
+      <pubDate>Mon, 14 Dec 2026 17:51:13 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-053-3blue1brown-nn-ch-6-transformers-the-tech-behind-llms-deep-l/053-3blue1brown-nn-ch-6-transformers-the-tech-behind-llms-deep-l.mp4" length="64414426" type="video/mp4"/>
+      <itunes:duration>0:27:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown NN Ch. 7 — Attention in transformers, step-by-step | Deep Learning Chapter 6</title>
       <description>3Blue1Brown, Neural networks playlist, item 7 of 10: Attention in transformers, step-by-step | Deep Learning Chapter 6. Continues from Chapter 1, 'But what is a neural network?'.
