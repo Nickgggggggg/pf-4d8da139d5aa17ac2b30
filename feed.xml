@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:07:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:56:22 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Actualized.org — How To Use Technology To Super-Charge Your Personal Growth</title>
+      <description>Nick asked for an Actualized.org (Leo Gura) video relevant to this topic. Leo talks about using technology as a tool for personal growth, and where gadgets become counterproductive. Talking-head format, 19:12. Note: this is the closest Actualized.org video found; the channel has no video specifically on merging humans with AI or transhumanism. https://www.youtube.com/watch?v=PKlXy11kipM
+
+Source: https://www.youtube.com/watch?v=PKlXy11kipM</description>
+      <itunes:summary>Nick asked for an Actualized.org (Leo Gura) video relevant to this topic. Leo talks about using technology as a tool for personal growth, and where gadgets become counterproductive. Talking-head format, 19:12. Note: this is the closest Actualized.org video found; the channel has no video specifically on merging humans with AI or transhumanism. https://www.youtube.com/watch?v=PKlXy11kipM
+
+Source: https://www.youtube.com/watch?v=PKlXy11kipM</itunes:summary>
+      <link>https://www.youtube.com/watch?v=PKlXy11kipM</link>
+      <guid isPermaLink="false">fa5e52ce-c193-4f86-9c85-64fa653a55be</guid>
+      <pubDate>Mon, 14 Dec 2026 18:56:11 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-064-actualized-org-how-to-use-technology-to-super-charge-your-pe/064-actualized-org-how-to-use-technology-to-super-charge-your-pe.mp4" length="71463128" type="video/mp4"/>
+      <itunes:duration>0:19:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/064-actualized-org-how-to-use-technology-to-super-charge-your-pe.jpg"/>
+    </item>
     <item>
       <title>Cleo Abram — Neuralink’s Newest Brain Chip Isn’t What You Think</title>
       <description>Headline pick for the human-AI merging path (big view). Cleo Abram visits Neuralink and Precision Neuroscience, explains how brain chips actually read the brain, and argues that this story is not about making us more like machines but about one of the most cutting-edge ways to keep us human. Hosted video with visuals, not animation; chosen on content. Chapters include how the brain works, whether implants can read thoughts, the Utah Array, Neuralink's implant and robot, current uses, and 'how are brain implants huge if true?'. https://www.youtube.com/watch?v=Vna0hkq7U1g
