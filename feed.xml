@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:06:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:07:02 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>Tomorrow Explained — Will We Connect Our Brains to Computers?</title>
+      <description>Merging path, step 2 of 3 (the problems). Animated overview. What brain chips do today (cursors, robot arms, speech), Neuralink, Synchron and Precision, writing into the brain, and the hurdles: surgery and scar tissue, abandoned implants, hacking, who owns brain data and neurorights, and whether healthy people will get chips. https://www.youtube.com/watch?v=6MUIeoszfe4
+
+Source: https://www.youtube.com/watch?v=6MUIeoszfe4</description>
+      <itunes:summary>Merging path, step 2 of 3 (the problems). Animated overview. What brain chips do today (cursors, robot arms, speech), Neuralink, Synchron and Precision, writing into the brain, and the hurdles: surgery and scar tissue, abandoned implants, hacking, who owns brain data and neurorights, and whether healthy people will get chips. https://www.youtube.com/watch?v=6MUIeoszfe4
+
+Source: https://www.youtube.com/watch?v=6MUIeoszfe4</itunes:summary>
+      <link>https://www.youtube.com/watch?v=6MUIeoszfe4</link>
+      <guid isPermaLink="false">da368ce5-d582-44b8-b378-cbcebe8767ac</guid>
+      <pubDate>Mon, 14 Dec 2026 18:06:52 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-063-tomorrow-explained-will-we-connect-our-brains-to-computers/063-tomorrow-explained-will-we-connect-our-brains-to-computers.mp4" length="43239435" type="video/mp4"/>
+      <itunes:duration>0:08:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/img/063-tomorrow-explained-will-we-connect-our-brains-to-computers.jpg"/>
+    </item>
     <item>
       <title>Silicon Anatomy — A Brain Chip Hears Only a Handful of Neurons</title>
       <description>Merging path, step 3 of 3 (start of the descent: electrodes and signals). Visual explainer. Follows the signal from the Utah array to Neuralink's threads: microvolt spikes, noise, filtering, scar tissue, and why each electrode hears only a handful of neurons, ending with spikes decoded into speech. https://www.youtube.com/watch?v=ahATFOyygJE
