@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:50:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:50:51 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>3Blue1Brown NN Ch. 8 — How might LLMs store facts | Deep Learning Chapter 7</title>
+      <description>3Blue1Brown, Neural networks playlist, item 8 of 10: How might LLMs store facts | Deep Learning Chapter 7. Continues from Chapter 1, 'But what is a neural network?'.
+
+Source: https://www.youtube.com/watch?v=9-Jl0dxWQs8</description>
+      <itunes:summary>3Blue1Brown, Neural networks playlist, item 8 of 10: How might LLMs store facts | Deep Learning Chapter 7. Continues from Chapter 1, 'But what is a neural network?'.
+
+Source: https://www.youtube.com/watch?v=9-Jl0dxWQs8</itunes:summary>
+      <link>https://www.youtube.com/watch?v=9-Jl0dxWQs8</link>
+      <guid isPermaLink="false">f17dfefd-a33f-4dc5-bd37-adebd32af8ed</guid>
+      <pubDate>Mon, 14 Dec 2026 17:50:41 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-051-3blue1brown-nn-ch-8-how-might-llms-store-facts-deep-learning/051-3blue1brown-nn-ch-8-how-might-llms-store-facts-deep-learning.mp4" length="56820531" type="video/mp4"/>
+      <itunes:duration>0:22:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>3Blue1Brown NN Ch. 9 — Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2</title>
       <description>3Blue1Brown, Neural networks playlist, item 9 of 10: Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2. Continues from Chapter 1, 'But what is a neural network?'.
