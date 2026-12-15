@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/music.xml" rel="self" type="application/rss+xml"/>
     <description>Private music feed, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:11:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:52:34 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover-music.png</url><title>Nick's Music</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>DJ Samir, DJ Zarek, DJ Duda, LUNXDIE — LUA NA PRAÇA</title>
+      <description>VAI PESANDO radio (seed: Anitor - VAI PESANDO), track 21 of 21. Brazilian phonk / Brazilian funk. Regular/original version.
+
+Source: https://www.youtube.com/watch?v=iLfVnU23E34</description>
+      <itunes:summary>VAI PESANDO radio (seed: Anitor - VAI PESANDO), track 21 of 21. Brazilian phonk / Brazilian funk. Regular/original version.
+
+Source: https://www.youtube.com/watch?v=iLfVnU23E34</itunes:summary>
+      <link>https://www.youtube.com/watch?v=iLfVnU23E34</link>
+      <guid isPermaLink="false">8789b750-580c-4da3-a29f-ab88a6cf0901</guid>
+      <pubDate>Tue, 15 Dec 2026 17:52:26 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/music-027-dj-samir-dj-zarek-dj-duda-lunxdie-lua-na-pra-a/027-dj-samir-dj-zarek-dj-duda-lunxdie-lua-na-pra-a.m4a" length="3491217" type="audio/mp4"/>
+      <itunes:duration>0:01:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>6arelyhuman — Faster n Harder</title>
       <description>Official audio of Faster n Harder by 6arelyhuman (original version).
