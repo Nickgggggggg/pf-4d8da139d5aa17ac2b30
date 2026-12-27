@@ -6,7 +6,7 @@
     <atom:link href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private learning videos and audio, curated for Nick.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:21:54 +0000</lastBuildDate>
     <itunes:author>Nick</itunes:author>
     <itunes:owner><itunes:name>Nick</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,21 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png"/>
     <image><url>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/cover.png</url><title>Nick's Learning Feed</title><link>https://nickgggggggg.github.io/pf-4d8da139d5aa17ac2b30/</link></image>
+    <item>
+      <title>nature video — Mind-reading computers turn brain activity into speech</title>
+      <description>Neural decoding in action: electrodes in or on the speech motor cortex record neuron activity while a person tries to speak, and a machine-learning model plus a language model turn those patterns into text, speech and avatar expressions. BCI map Step 14 (decoding), bridge to Step 17.
+
+Source: https://www.youtube.com/watch?v=ZkxUzDzwexE</description>
+      <itunes:summary>Neural decoding in action: electrodes in or on the speech motor cortex record neuron activity while a person tries to speak, and a machine-learning model plus a language model turn those patterns into text, speech and avatar expressions. BCI map Step 14 (decoding), bridge to Step 17.
+
+Source: https://www.youtube.com/watch?v=ZkxUzDzwexE</itunes:summary>
+      <link>https://www.youtube.com/watch?v=ZkxUzDzwexE</link>
+      <guid isPermaLink="false">3d7f7634-282b-4728-b2ab-5c84b46bf109</guid>
+      <pubDate>Sun, 27 Dec 2026 17:21:44 +0000</pubDate>
+      <enclosure url="https://github.com/Nickgggggggg/pf-4d8da139d5aa17ac2b30/releases/download/ep-072-nature-video-mind-reading-computers-turn-brain-activity-into/072-nature-video-mind-reading-computers-turn-brain-activity-into.mp4" length="44120521" type="video/mp4"/>
+      <itunes:duration>0:05:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Welch Labs — The F=ma of Artificial Intelligence [Backpropagation, How Models Learn Part 2]</title>
       <description>Continues How Models Learn Part 1: builds a toy classifier, then walks through softmax, cross-entropy loss, gradients, backpropagation and gradient descent, and watches the model learn. ML map Stage 3.
